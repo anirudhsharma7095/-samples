@@ -1,2 +1,2 @@
 # -samples
-This is a sample for practice..
+This is a sample for practice.
